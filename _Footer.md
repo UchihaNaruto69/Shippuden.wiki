@@ -1,0 +1,1 @@
+https://c4.wallpaperflare.com/wallpaper/449/501/213/uzumaki-naruto-uchiha-sasuke-naruto-wallpaper-preview.jpg
